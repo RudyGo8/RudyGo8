@@ -3759,23 +3759,65 @@
       "date": "2026-11-28",
       "total_seconds": 9560.986,
       "languages": {
-        "Other": 8933.889,
-        "Bash": 627.097
+        "Other": 9345.136,
+        "Bash": 215.85
       },
       "editors": {
-        "Edge": 9560.986
+        "Edge": 9040.754,
+        "Claude Code": 520.232
       }
     },
     "2026-11-29": {
       "date": "2026-11-29",
-      "total_seconds": 4607.281,
+      "total_seconds": 28581.732,
       "languages": {
-        "Other": 4607.281
+        "Other": 15852.812,
+        "Python": 4277.494,
+        "Markdown": 2670.916,
+        "Vue": 1571.421,
+        "TypeScript": 1425.786,
+        "Bash": 1291.54,
+        "Makefile": 734.713,
+        "JSON": 280.249,
+        "Go": 160.175,
+        "Git Config": 140.776,
+        "Docker": 86.107,
+        "YAML": 38.534,
+        "JavaScript": 28.942,
+        "Nix": 13.225,
+        "Text": 9.042
       },
       "editors": {
-        "Edge": 4607.281
+        "Edge": 15376.828,
+        "Claude Code": 13101.771,
+        "VS Code": 103.133
+      }
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "total_seconds": 24467.423,
+      "languages": {
+        "Other": 8331.835,
+        "Python": 7822.858,
+        "Markdown": 5216.006,
+        "TypeScript": 633.568,
+        "Vue": 554.948,
+        "JavaScript": 491.68,
+        "Text": 352.387,
+        "Bash": 318.682,
+        "PowerShell": 289.39,
+        "SCSS": 193.271,
+        "HTML": 142.834,
+        "JSON": 118.796,
+        "TSConfig": 1.168
+      },
+      "editors": {
+        "Claude Code": 13936.965,
+        "Edge": 8479.712,
+        "VS Code": 1271.546,
+        "Codex Vscode": 779.2
       }
     }
   },
-  "updated_at": "2026-11-29T15:32:35.391364+08:00"
+  "updated_at": "2026-11-30T16:30:04.494485+08:00"
 }
