@@ -3850,8 +3850,8 @@
       "date": "2026-12-02",
       "total_seconds": 47559.239,
       "languages": {
-        "Other": 19932.593,
-        "Python": 12056.439,
+        "Other": 19939.596,
+        "Python": 12049.436,
         "Vue": 5349.753,
         "Bash": 3776.327,
         "Markdown": 2039.022,
@@ -3865,8 +3865,8 @@
         "CSS": 10.321
       },
       "editors": {
-        "Edge": 18246.77,
-        "Claude Code": 17645.384,
+        "Edge": 18253.773,
+        "Claude Code": 17638.381,
         "VS Code": 7799.181,
         "Codex Vscode": 3867.904
       }
@@ -3894,23 +3894,49 @@
     },
     "2026-12-04": {
       "date": "2026-12-04",
-      "total_seconds": 11993.843,
+      "total_seconds": 65675.26,
       "languages": {
-        "Python": 9452.753,
-        "Other": 1131.495,
-        "Markdown": 793.219,
-        "Vue": 533.196,
-        "TypeScript": 48.238,
-        "Text": 33.64,
-        "JSON": 1.302
+        "Python": 31033.076,
+        "Other": 18643.773,
+        "Vue": 6846.493,
+        "TypeScript": 3733.826,
+        "Markdown": 3586.173,
+        "Bash": 628.342,
+        "Text": 562.634,
+        "JSON": 324.217,
+        "JavaScript": 298.261,
+        "Git": 9.942,
+        "Docker": 8.523
       },
       "editors": {
-        "Claude Code": 9810.801,
-        "Edge": 1131.495,
-        "Codex Vscode": 1048.773,
-        "VS Code": 2.774
+        "VS Code": 31849.595,
+        "Edge": 16552.958,
+        "Claude Code": 12408.287,
+        "Codex Vscode": 4864.42
+      }
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "total_seconds": 29819.956,
+      "languages": {
+        "Python": 13594.983,
+        "Other": 8203.525,
+        "Vue": 2446.738,
+        "TypeScript": 1475.192,
+        "JavaScript": 1429.509,
+        "JSON": 780.66,
+        "Markdown": 722.943,
+        "Bash": 602.983,
+        "Java": 540.979,
+        "TOML": 22.444
+      },
+      "editors": {
+        "Claude Code": 21745.073,
+        "Edge": 7445.958,
+        "Codex Vscode": 540.186,
+        "VS Code": 88.739
       }
     }
   },
-  "updated_at": "2026-12-04T09:07:51.365557+08:00"
+  "updated_at": "2026-12-05T15:53:44.823910+08:00"
 }
