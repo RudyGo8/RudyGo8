@@ -3917,26 +3917,56 @@
     },
     "2026-12-05": {
       "date": "2026-12-05",
-      "total_seconds": 29819.956,
+      "total_seconds": 60514.282,
       "languages": {
-        "Python": 13594.983,
-        "Other": 8203.525,
-        "Vue": 2446.738,
-        "TypeScript": 1475.192,
-        "JavaScript": 1429.509,
-        "JSON": 780.66,
-        "Markdown": 722.943,
-        "Bash": 602.983,
+        "Other": 22016.869,
+        "Python": 19021.32,
+        "TypeScript": 4669.965,
+        "Vue": 4019.868,
+        "JavaScript": 3476.874,
+        "Markdown": 2863.784,
+        "JSON": 922.255,
+        "SCSS": 835.328,
+        "HTML": 690.864,
+        "Bash": 638.327,
         "Java": 540.979,
-        "TOML": 22.444
+        "Text": 376.491,
+        "SQL": 361.55,
+        "XML": 48.361,
+        "TOML": 26.14,
+        "CSS": 5.307
       },
       "editors": {
-        "Claude Code": 21745.073,
-        "Edge": 7445.958,
-        "Codex Vscode": 540.186,
-        "VS Code": 88.739
+        "Claude Code": 30148.55,
+        "Edge": 20522.116,
+        "VS Code": 7868.598,
+        "Codex Vscode": 1975.018
+      }
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "total_seconds": 24723.996,
+      "languages": {
+        "Vue": 6848.368,
+        "Other": 5838.481,
+        "Python": 3918.5,
+        "JavaScript": 1900.454,
+        "JSON": 1684.025,
+        "TypeScript": 1306.057,
+        "Markdown": 1196.043,
+        "PowerShell": 954.602,
+        "Git Config": 597.771,
+        "Text": 282.486,
+        "Batchfile": 149.091,
+        "SCSS": 48.118
+      },
+      "editors": {
+        "Claude Code": 13752.85,
+        "Edge": 5769.719,
+        "VS Code": 5122.635,
+        "Codex Vscode": 78.792
       }
     }
   },
-  "updated_at": "2026-12-05T15:53:44.823910+08:00"
+  "updated_at": "2026-12-06T15:39:49.508074+08:00"
 }
