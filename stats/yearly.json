@@ -3945,28 +3945,54 @@
     },
     "2026-12-06": {
       "date": "2026-12-06",
-      "total_seconds": 24723.996,
+      "total_seconds": 53888.402,
       "languages": {
-        "Vue": 6848.368,
-        "Other": 5838.481,
-        "Python": 3918.5,
-        "JavaScript": 1900.454,
-        "JSON": 1684.025,
-        "TypeScript": 1306.057,
-        "Markdown": 1196.043,
+        "Other": 14451.066,
+        "Python": 12268.789,
+        "Vue": 9162.836,
+        "JavaScript": 5936.128,
+        "TypeScript": 3901.599,
+        "Markdown": 3170.393,
+        "JSON": 1876.972,
+        "Bash": 982.103,
         "PowerShell": 954.602,
         "Git Config": 597.771,
         "Text": 282.486,
         "Batchfile": 149.091,
+        "SQL": 106.448,
         "SCSS": 48.118
       },
       "editors": {
-        "Claude Code": 13752.85,
-        "Edge": 5769.719,
-        "VS Code": 5122.635,
-        "Codex Vscode": 78.792
+        "VS Code": 36446.25,
+        "Edge": 14257.251,
+        "Claude Code": 2309.373,
+        "Codex Vscode": 875.528
+      }
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "total_seconds": 26306.177,
+      "languages": {
+        "Python": 11586.996,
+        "Other": 8745.842,
+        "TypeScript": 2276.832,
+        "Markdown": 1764.122,
+        "Bash": 1233.095,
+        "Vue": 191.135,
+        "JSON": 172.483,
+        "JavaScript": 142.454,
+        "Text": 90.435,
+        "Docker": 64.232,
+        "Nginx configuration file": 32.484,
+        "YAML": 6.067
+      },
+      "editors": {
+        "VS Code": 12077.17,
+        "Edge": 7851.672,
+        "Claude Code": 4855.449,
+        "Codex Vscode": 1521.886
       }
     }
   },
-  "updated_at": "2026-12-06T15:39:49.508074+08:00"
+  "updated_at": "2026-12-07T16:20:48.769329+08:00"
 }
