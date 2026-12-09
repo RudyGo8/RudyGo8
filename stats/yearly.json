@@ -3995,25 +3995,47 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "total_seconds": 50020.238,
+      "total_seconds": 66426.564,
       "languages": {
-        "Other": 15725.686,
-        "Python": 15575.784,
-        "Vue": 12084.51,
-        "Markdown": 2342.904,
-        "TypeScript": 1970.42,
-        "JavaScript": 1439.967,
-        "JSON": 543.538,
+        "Python": 24890.168,
+        "Other": 16833.813,
+        "Vue": 14291.281,
+        "Markdown": 4154.962,
+        "TypeScript": 3431.105,
+        "JavaScript": 1807.626,
+        "JSON": 640.585,
         "Bash": 331.212,
+        "HTML": 39.595,
         "Git Config": 6.217
       },
       "editors": {
-        "Claude Code": 22463.714,
-        "Edge": 15595.466,
-        "VS Code": 10690.804,
+        "Claude Code": 26405.837,
+        "VS Code": 21998.963,
+        "Edge": 16751.51,
         "Codex Vscode": 1270.254
+      }
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "total_seconds": 32020.644,
+      "languages": {
+        "Other": 12416.402,
+        "Python": 11025.493,
+        "Vue": 3463.881,
+        "Markdown": 2861.758,
+        "TypeScript": 1353.223,
+        "JSON": 694.827,
+        "Bash": 182.649,
+        "HTML": 22.411
+      },
+      "editors": {
+        "VS Code": 11170.257,
+        "Edge": 10514.892,
+        "Claude Code": 8781.283,
+        "Codex Vscode": 1428.634,
+        "Codex CLI": 125.578
       }
     }
   },
-  "updated_at": "2026-12-08T18:58:16.976204+08:00"
+  "updated_at": "2026-12-09T19:31:07.903355+08:00"
 }
