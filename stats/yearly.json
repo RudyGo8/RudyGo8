@@ -4083,7 +4083,32 @@
         "Claude Code": 7379.374,
         "Codex Vscode": 3191.754
       }
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "total_seconds": 48724.953,
+      "languages": {
+        "Other": 11917.616,
+        "Vue": 9158.091,
+        "Markdown": 8109.328,
+        "Python": 5664.087,
+        "Text": 3657.693,
+        "TypeScript": 2655.784,
+        "JavaScript": 2583.303,
+        "JSON": 1909.541,
+        "Bash": 1691.946,
+        "SCSS": 1370.757,
+        "HTML": 6.433,
+        "YAML": 0.37,
+        "CSS": 0.004
+      },
+      "editors": {
+        "VS Code": 22340.366,
+        "Edge": 10881.763,
+        "Claude Code": 8148.957,
+        "Codex Vscode": 7353.867
+      }
     }
   },
-  "updated_at": "2026-12-11T23:12:53.633207+08:00"
+  "updated_at": "2026-12-12T22:51:09.395664+08:00"
 }
