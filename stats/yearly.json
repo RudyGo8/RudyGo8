@@ -4125,11 +4125,23 @@
       },
       "editors": {
         "Edge": 13857.548,
-        "VS Code": 13354.628,
-        "Claude Code": 5746.6,
+        "VS Code": 13325.797,
+        "Claude Code": 5775.431,
         "Codex Vscode": 2942.536
+      }
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "total_seconds": 4413.561,
+      "languages": {
+        "Other": 4413.561
+      },
+      "editors": {
+        "Edge": 4146.013,
+        "Codex Vscode": 267.544,
+        "VS Code": 0.004
       }
     }
   },
-  "updated_at": "2026-12-13T21:30:43.123547+08:00"
+  "updated_at": "2026-12-14T22:15:18.541952+08:00"
 }
