@@ -29,7 +29,7 @@ jobs:
           # 此插件为文档中的 🧮 Repositories traffic
           plugin_traffic: yes
           # 此插件为文档中的 👨‍💻 Lines of code changed
-          plugin_lines: yes
+          plugin_lines: no
           # 此插件为文档中的 🙋 Introduction
           plugin_introduction: yes
           # 此插件为文档中的 🎫 Gists
