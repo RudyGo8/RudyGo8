@@ -4179,26 +4179,46 @@
     },
     "2026-12-17": {
       "date": "2026-12-17",
-      "total_seconds": 15148.233,
+      "total_seconds": 44499.795,
       "languages": {
-        "Other": 11684.937,
-        "Vue": 2031.71,
-        "Python": 515.786,
-        "TypeScript": 350.665,
-        "Markdown": 204.172,
-        "SCSS": 158.566,
-        "YAML": 110.976,
+        "Other": 22776.142,
+        "Vue": 7065.859,
+        "Markdown": 5386.058,
+        "Python": 4372.118,
+        "TypeScript": 2799.552,
+        "SCSS": 1293.859,
+        "JSON": 447.037,
+        "JavaScript": 144.698,
+        "YAML": 114.112,
         "HTML": 47.895,
-        "JSON": 25.934,
-        "CSS": 17.592
+        "Bash": 29.907,
+        "CSS": 22.558
       },
       "editors": {
-        "Edge": 7641.616,
-        "VS Code": 3749.962,
-        "Codex Vscode": 2471.4,
-        "Claude Code": 1285.255
+        "VS Code": 17798.499,
+        "Edge": 17787.654,
+        "Codex Vscode": 7814.412,
+        "Claude Code": 1099.23
+      }
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "total_seconds": 12852.123,
+      "languages": {
+        "Other": 6485.48,
+        "Vue": 2941.117,
+        "Python": 2296.571,
+        "TypeScript": 922.998,
+        "Markdown": 104.67,
+        "JSON": 101.287
+      },
+      "editors": {
+        "Edge": 5978.925,
+        "VS Code": 3391.375,
+        "Codex Vscode": 2250.964,
+        "Claude Code": 1230.859
       }
     }
   },
-  "updated_at": "2026-12-17T13:57:15.729335+08:00"
+  "updated_at": "2026-12-18T13:28:58.198535+08:00"
 }
