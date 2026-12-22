@@ -4181,11 +4181,11 @@
       "date": "2026-12-17",
       "total_seconds": 44499.795,
       "languages": {
-        "Other": 22776.142,
+        "Other": 22818.892,
         "Vue": 7065.859,
-        "Markdown": 5386.058,
+        "Markdown": 5371.385,
         "Python": 4372.118,
-        "TypeScript": 2799.552,
+        "TypeScript": 2771.475,
         "SCSS": 1293.859,
         "JSON": 447.037,
         "JavaScript": 144.698,
@@ -4195,10 +4195,10 @@
         "CSS": 22.558
       },
       "editors": {
-        "VS Code": 17798.499,
-        "Edge": 17787.654,
+        "VS Code": 17755.749,
+        "Edge": 17553.228,
         "Codex Vscode": 7814.412,
-        "Claude Code": 1099.23
+        "Claude Code": 1376.406
       }
     },
     "2026-12-18": {
@@ -4242,17 +4242,44 @@
     },
     "2026-12-21": {
       "date": "2026-12-21",
-      "total_seconds": 12911.967,
+      "total_seconds": 31378.732,
       "languages": {
-        "Other": 12879.109,
-        "Text": 32.858
+        "Other": 28132.522,
+        "Markdown": 1719.425,
+        "Python": 1033.304,
+        "Text": 213.692,
+        "TypeScript": 156.52,
+        "YAML": 61.726,
+        "JSON": 40.682,
+        "Vue": 12.009,
+        "SCSS": 4.736,
+        "Bash": 4.116
       },
       "editors": {
-        "Edge": 11609.584,
-        "Claude Code": 1222.349,
-        "VS Code": 80.034
+        "Edge": 25369.945,
+        "Claude Code": 3376.079,
+        "Codex Vscode": 1708.847,
+        "VS Code": 923.861
+      }
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "total_seconds": 16362.27,
+      "languages": {
+        "Other": 8647.485,
+        "Python": 5805.861,
+        "Markdown": 1076.832,
+        "Text": 601.131,
+        "Bash": 228.516,
+        "HTML": 1.783,
+        "YAML": 0.662
+      },
+      "editors": {
+        "Edge": 8595.463,
+        "VS Code": 5521.188,
+        "Claude Code": 2245.619
       }
     }
   },
-  "updated_at": "2026-12-21T13:45:44.514192+08:00"
+  "updated_at": "2026-12-22T14:46:53.762611+08:00"
 }
