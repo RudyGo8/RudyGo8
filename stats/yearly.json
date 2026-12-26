@@ -4326,22 +4326,33 @@
     },
     "2026-12-25": {
       "date": "2026-12-25",
-      "total_seconds": 13793.817,
+      "total_seconds": 30256.237,
       "languages": {
-        "Other": 10969.399,
-        "Python": 1271.505,
-        "Markdown": 1150.937,
-        "TypeScript": 204.526,
+        "Other": 21742.538,
+        "Markdown": 3474.195,
+        "TypeScript": 2831.124,
+        "Python": 1385.505,
+        "JSON": 632.56,
         "Vue": 161.745,
-        "HTML": 28.57,
-        "JSON": 7.135
+        "HTML": 28.57
       },
       "editors": {
-        "Edge": 10894.734,
-        "VS Code": 2319.275,
-        "Claude Code": 579.808
+        "Edge": 21442.689,
+        "VS Code": 6728.112,
+        "Codex Vscode": 1198.902,
+        "Claude Code": 886.534
+      }
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "total_seconds": 1.641,
+      "languages": {
+        "Other": 1.641
+      },
+      "editors": {
+        "Edge": 1.641
       }
     }
   },
-  "updated_at": "2026-12-25T14:09:22.007928+08:00"
+  "updated_at": "2026-12-26T13:58:49.859585+08:00"
 }
