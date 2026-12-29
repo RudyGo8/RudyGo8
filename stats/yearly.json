@@ -4365,19 +4365,38 @@
     },
     "2026-12-28": {
       "date": "2026-12-28",
-      "total_seconds": 14980.958,
+      "total_seconds": 28943.044,
       "languages": {
-        "Other": 11032.881,
-        "TypeScript": 2683.85,
+        "Other": 23788.355,
+        "TypeScript": 3890.234,
         "Markdown": 1233.46,
-        "Python": 30.767
+        "Python": 30.767,
+        "JSON": 0.228
       },
       "editors": {
-        "Edge": 9944.457,
-        "VS Code": 4198.428,
-        "Codex Vscode": 838.073
+        "Edge": 19766.227,
+        "VS Code": 4569.878,
+        "Claude Code": 2592.335,
+        "Codex Vscode": 2014.604
+      }
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "total_seconds": 17407.971,
+      "languages": {
+        "Other": 14649.736,
+        "CSV": 2283.068,
+        "Git Config": 453.725,
+        "Diff": 20.205,
+        "Text": 1.237
+      },
+      "editors": {
+        "Edge": 14022.665,
+        "Codex Vscode": 2958.563,
+        "VS Code": 295.985,
+        "Claude Code": 130.758
       }
     }
   },
-  "updated_at": "2026-12-28T14:44:14.309508+08:00"
+  "updated_at": "2026-12-29T15:14:26.296409+08:00"
 }
