@@ -4382,21 +4382,33 @@
     },
     "2026-12-29": {
       "date": "2026-12-29",
-      "total_seconds": 17407.971,
+      "total_seconds": 29596.772,
       "languages": {
-        "Other": 14649.736,
+        "Other": 26838.537,
         "CSV": 2283.068,
         "Git Config": 453.725,
         "Diff": 20.205,
         "Text": 1.237
       },
       "editors": {
-        "Edge": 14022.665,
+        "Edge": 26211.466,
         "Codex Vscode": 2958.563,
         "VS Code": 295.985,
         "Claude Code": 130.758
       }
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "total_seconds": 15179.516,
+      "languages": {
+        "Other": 15054.56,
+        "Git Config": 124.956
+      },
+      "editors": {
+        "Edge": 14953.188,
+        "Codex Vscode": 226.328
+      }
     }
   },
-  "updated_at": "2026-12-29T15:14:26.296409+08:00"
+  "updated_at": "2026-12-30T14:36:37.276474+08:00"
 }
