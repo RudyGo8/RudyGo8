@@ -4435,14 +4435,32 @@
     },
     "2027-01-01": {
       "date": "2027-01-01",
-      "total_seconds": 1103.822,
+      "total_seconds": 18263.164,
       "languages": {
-        "Other": 1103.822
+        "Other": 15710.092,
+        "Python": 1781.048,
+        "Markdown": 494.302,
+        "Text": 242.549,
+        "HTML": 22.687,
+        "INI": 12.486
       },
       "editors": {
-        "Edge": 1103.822
+        "Edge": 15741.977,
+        "Claude Code": 1237.926,
+        "VS Code": 836.595,
+        "Codex Vscode": 446.666
+      }
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "total_seconds": 2128.874,
+      "languages": {
+        "Other": 2128.874
+      },
+      "editors": {
+        "Edge": 2128.874
       }
     }
   },
-  "updated_at": "2027-01-01T15:00:28.400643+08:00"
+  "updated_at": "2027-01-02T14:30:11.593903+08:00"
 }
